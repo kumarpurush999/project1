@@ -1,4 +1,4 @@
-
+print("purush")
 def get_students():
     students = [
         {"id": 1, "name": "Rahul"},
