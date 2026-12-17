@@ -1,4 +1,6 @@
 print("purush")
+print("hii")
+print("hello")
 def get_students():
     students = [
         {"id": 1, "name": "Rahul"},
